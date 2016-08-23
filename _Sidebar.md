@@ -5,6 +5,6 @@
   * [Additional Settings](Settings)
   * [Doubleclick for Publishers](DFP)
   * [Page View](Page View)
-  * [Custom Content Frame](Custom Frame)
+  * [Custom Content Frame](Content Frame)
   * [Proguard](Proguard)
 * [Before you go live...](Before You Go Live)
