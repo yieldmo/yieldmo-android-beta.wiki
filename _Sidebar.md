@@ -16,3 +16,8 @@
 * [Page View](Page View)
 * [Custom Content Frame](Content Frame)
 * [Proguard](Proguard)
+
+--------
+
+**Have a previous SDK?**
+* [Upgrade Guide](Upgrade Guide)
