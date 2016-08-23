@@ -4,7 +4,7 @@
 
 ---------
 
-##### Start Here
+**Start Here**
 * [Integration](Integration)
 * [Doubleclick for Publishers](DFP)
 * [Before you Launch](Before You Go Live)
