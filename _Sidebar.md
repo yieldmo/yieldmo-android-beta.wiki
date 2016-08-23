@@ -1,10 +1,14 @@
-## Contents
+# Android-SDK-Beta
+* [Home](Home)
+* [Key Terms](Key Terms)
+---
+#### Start Here
 * [Integration](Integration)
+* [Doubleclick for Publishers](DFP)
+* [Before you Launch](Before You Go Live)
+---
 * [Listening for Ad Events](Listening for Ad Events)
-* **Advanced**
-  * [Additional Settings](Settings)
-  * [Doubleclick for Publishers](DFP)
-  * [Page View](Page View)
-  * [Custom Content Frame](Content Frame)
-  * [Proguard](Proguard)
-* [Before you go live...](Before You Go Live)
+* [Additional Settings](Settings)
+* [Page View](Page View)
+* [Custom Content Frame](Content Frame)
+* [Proguard](Proguard)
